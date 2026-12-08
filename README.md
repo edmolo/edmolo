@@ -22,10 +22,6 @@ My work is split between quantitative methods and personality development. In ge
 - Personality Assessment
 - Bayesian inference
 
-
-  - New ways to model terminal declines in personality and well-being
-
-
 ### My tech stack
 <p align = "left">
   <img src = "doom_emacs_logo.png" alt = "Doom Emacs" width = "10%" height = "10%"> 
