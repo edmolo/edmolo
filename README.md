@@ -23,7 +23,6 @@ My work is split between quantitative methods and personality development. In ge
 - Bayesian inference
 
 
-- 🔭 I’m currently working on ...
   - New ways to model terminal declines in personality and well-being
 
 - 🌱 I’m currently learning ...
