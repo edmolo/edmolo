@@ -26,7 +26,6 @@ My work is split between quantitative methods and personality development. In ge
   
 <p align="left">
   <img src = "https://github.com/jaidetree/doom-icon/blob/master/cute-doom/src/doom.iconset/icon_128x128.png" alt = "Doom Emacs" width = "10%" height = "10%"> 
-</p>
   <img src="stan_logo.png" alt="Stan" width="10%" height="10%">
 </p>
 <p align = "left"> 
